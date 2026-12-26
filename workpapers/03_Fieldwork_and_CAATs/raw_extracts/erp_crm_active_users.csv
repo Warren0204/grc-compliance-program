@@ -1,0 +1,31 @@
+Extract_Date,User_ID,Employee_ID,ERP_Display_Name,Corporate_Email,Department,System_Name,Account_Status,Assigned_Roles,Last_Login_Date,Payroll_Bank_Token,Address_Block_Ref,Last_Vendor_Action_Log
+2026-12-20,USR-001,EMP-1001,Daniel Alvarez,d.alvarez@aegis-cebu.example,Claims Ops,Claims_Settlement_ERP,Disabled,Claims_Processor,2026-10-13,SYN-BNK-1101,SYN-BLK-01A,None
+2026-12-20,USR-002,EMP-1002,Carlo Bautista,c.bautista@aegis-cebu.example,Claims Ops,Claims_Settlement_ERP,Active,Claims_Processor,2026-12-17,SYN-BNK-1102,SYN-BLK-02B,None
+2026-12-20,USR-003,EMP-1003,Sofia Castillo,s.castillo@aegis-cebu.example,Finance AP,Core_Finance_ERP,Disabled,AP_Viewer,2026-10-27,SYN-BNK-1103,SYN-BLK-03C,None
+2026-12-20,USR-004,EMP-1004,Maria E. Santos,m.delacruz@aegis-cebu.example,claims ops,Claims_Settlement_ERP,Active,Claims_Adjuster,2026-12-16,SYN-BNK-1104,SYN-BLK-04A,None
+2026-12-20,USR-005,EMP-1007,Paolo Villanueva,p.villanueva@aegis-cebu.example,Finance AP,Core_Finance_ERP,Active,AP_Analyst;Invoice_Entry,2026-12-18,SYN-BNK-1107,SYN-BLK-05D,None
+2026-12-20,USR-006,EMP-1009,Jose Reyes-Alvarez,j.reyes@aegis-cebu.example,IT Ops,Core_Finance_ERP,Active ,IT_Support_L2,2026-12-19,SYN-BNK-1109,SYN-BLK-06B,None
+2026-12-20,USR-007,EMP-1012,Clarissa Mendoza,c.mendoza@aegis-cebu.example,Broker Ops,Policy_Admin_CRM,Active,Broker_Coordinator,2026-12-18,SYN-BNK-1112,SYN-BLK-07E,None
+2026-12-20,USR-008,EMP-1014,Marco Soriano,m.soriano@aegis-cebu.example,Policy Admin,Policy_Admin_CRM,Active,Policy_Specialist,2026-12-19,SYN-BNK-1114,SYN-BLK-08A,None
+2026-12-20,USR-009,EMP-2001,Aileen Domingo,a.domingo@aegis-cebu.example,Finance AP,Core_Finance_ERP,Active,AP_Analyst;Invoice_Entry,2026-12-19,SYN-BNK-2201,SYN-BLK-11B,None
+2026-12-20,USR-010,EMP-2002,Gabriel Aquino,g.aquino@aegis-cebu.example,Finance AP,Core_Finance_ERP,Active,Payment_Approve,2026-12-19,SYN-BNK-2202,SYN-BLK-12C,None
+2026-12-20,USR-011,EMP-2003,Patricia Ramos,p.ramos@aegis-cebu.example,Finance AP,Core_Finance_ERP,Active,AP_Analyst;Vendor_Master_Create;Payment_Approve,2026-12-19,SYN-BNK-7712,SYN-BLK-09C,Created VND-309 (Apex Office Synthetic) [Bank:SYN-BNK-7712 | Addr:SYN-BLK-09C]
+2026-12-20,USR-012,EMP-2004,Kenneth Cruz,k.cruz@aegis-cebu.example,Finance AP,Core_Finance_ERP,Active,Vendor_Master_Create,2026-12-19,SYN-BNK-2204,SYN-BLK-13A,Created VND-310 (Visayas Couriers Synthetic) [Bank:SYN-BNK-8801 | Addr:SYN-BLK-31F]
+2026-12-20,USR-013,EMP-2005,Liza Mercado,l.mercado@aegis-cebu.example,Claims Ops,Claims_Settlement_ERP,Active,Claims_Processor,2026-12-19,SYN-BNK-2205,SYN-BLK-14B,None
+2026-12-20,USR-014,EMP-2006,Ryan Pascual,r.pascual@aegis-cebu.example,Claims Ops,Claims_Settlement_ERP,Active,Claims_Supervisor,2026-12-19,SYN-BNK-2206,SYN-BLK-15C,None
+2026-12-20,USR-015,EMP-2007,Tessa Morales,t.morales@aegis-cebu.example,Policy Admin,Policy_Admin_CRM,Active,Policy_Specialist,2026-12-19,SYN-BNK-2207,SYN-BLK-16D,None
+2026-12-20,USR-016,EMP-2008,Dennis Navarro,d.navarro@aegis-cebu.example,FINANCE AP,Core_Finance_ERP,Active,AP_Senior;Vendor_Master_Create;Payment_Approve,2026-12-19,SYN-BNK-5520,SYN-BLK-17A,Created VND-314 (Cebu Freight Synthetic) [Bank:SYN-BNK-9910 | Addr:SYN-BLK-22F]
+2026-12-20,USR-017,EMP-2009,Karen Salazar,k.salazar@aegis-cebu.example,Policy Admin,Policy_Admin_CRM,Active,Policy_Lead,2026-12-19,SYN-BNK-2209,SYN-BLK-18B,None
+2026-12-20,USR-018,EMP-2010,Vincent Tan,v.tan@aegis-cebu.example,IT IAM,Core_Finance_ERP,Active,IAM_Provisioner,2026-12-19,SYN-BNK-2210,SYN-BLK-19C,None
+2026-12-20,USR-019,EMP-2011,Grace Ortega,g.ortega@aegis-cebu.example,HR Ops,Policy_Admin_CRM,Active,HR_ReadOnly,2026-12-19,SYN-BNK-2211,SYN-BLK-20D,None
+2026-12-20,USR-020,EMP-2012,Jerome Velasco,j.velasco@aegis-cebu.example,Broker Ops,Policy_Admin_CRM,Active,Broker_Coordinator,2026-12-19,SYN-BNK-2212,SYN-BLK-21A,None
+2026-12-20,USR-021,EMP-2013,Nadine Perez,n.perez@aegis-cebu.example,Contact Center,Policy_Admin_CRM,Active,Agent_Tier1,2026-12-19,SYN-BNK-2213,SYN-BLK-23B,None
+2026-12-20,USR-022,EMP-2014,Adrian Chua,a.chua@aegis-cebu.example,Contact Center,Policy_Admin_CRM,Active,Agent_Tier2,2026-12-19,SYN-BNK-2214,SYN-BLK-24C,None
+2026-12-20,USR-023,EMP-2015,Michelle Gomez,m.gomez@aegis-cebu.example,GRC Compliance,Core_Finance_ERP,Active,Audit_ReadOnly,2026-12-19,SYN-BNK-2215,SYN-BLK-25D,None
+2026-12-20,USR-024,EMP-2016,Christian Sy,c.sy@aegis-cebu.example,Claims Ops,Claims_Settlement_ERP,Active,Claims_Processor,2026-12-19,SYN-BNK-2216,SYN-BLK-26A,None
+2026-12-20,USR-025,EMP-2017,Valerie Diaz,v.diaz@aegis-cebu.example,Claims Ops,Claims_Settlement_ERP,Active,Claims_Adjuster,2026-12-19,SYN-BNK-2217,SYN-BLK-27B,None
+2026-12-20,USR-026,EMP-2018,Bryan Rivera,b.rivera@aegis-cebu.example,Finance AP,Core_Finance_ERP,Active,AP_Viewer,2026-12-19,SYN-BNK-2218,SYN-BLK-28C,None
+2026-12-20,USR-027,EMP-2019,Sheila Aguilar,s.aguilar@aegis-cebu.example,Broker Ops,Policy_Admin_CRM,Active,Broker_Lead,2026-12-19,SYN-BNK-2219,SYN-BLK-29D,None
+2026-12-20,USR-028,EMP-2020,Noel Fernandez,n.fernandez@aegis-cebu.example,IT Ops,Claims_Settlement_ERP,Active,App_Support_ReadOnly,2026-12-19,SYN-BNK-2220,SYN-BLK-30A,None
+2026-12-20,USR-029,EMP-2021,tricia.lopez,t.lopez@aegis-cebu.example,Contact Center,Policy_Admin_CRM,Active,Agent_Tier1,2026-12-19,SYN-BNK-2221,SYN-BLK-32B,None
+2026-12-20,USR-030,EMP-2022,Oscar Medina,o.medina@aegis-cebu.example,Policy Admin,Policy_Admin_CRM,Active,Policy_Specialist,2026-12-19,SYN-BNK-2222,SYN-BLK-33C,None

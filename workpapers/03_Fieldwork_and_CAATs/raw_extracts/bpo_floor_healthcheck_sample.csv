@@ -1,0 +1,51 @@
+Check_ID,Audit_Date,Floor_Zone,Shift,Workstation_ID,Employee_ID,GPO_ScreenLock_Mins,GPO_Compliant,Clean_Desk_Pass,Visitor_Log_Status,Training_Status,Auditor_Note
+CHK-001,2026-12-18,Zone-A,Day,WS-CEB-001,EMP-3001,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-002,2026-12-18,Zone-A,Day,WS-CEB-002,EMP-3002,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-003,2026-12-18,Zone-A,Day,WS-CEB-003,EMP-3003,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-004,2026-12-18,Zone-A,Day,WS-CEB-004,EMP-3004,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-005,2026-12-18,Zone-A,Day,WS-CEB-005,EMP-3005,5,Yes,Yes,N/A_No_Visitors,Overdue,Annual phishing module overdue 19d
+CHK-006,2026-12-18,Zone-A,Day,WS-CEB-006,EMP-3006,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-007,2026-12-18,Zone-A,Mid,WS-CEB-007,EMP-3007,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-008,2026-12-18,Zone-A,Mid,WS-CEB-008,EMP-3008,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-009,2026-12-18,Zone-A,Mid,WS-CEB-009,EMP-3009,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-010,2026-12-18,Zone-A,Mid,WS-CEB-010,EMP-3010,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-011,2026-12-18,Zone-A,Night,WS-CEB-011,EMP-3011,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-012,2026-12-18,Zone-A,night,WS-CEB-012,EMP-3012,5,Yes,Yes,N/A_No_Visitors,Overdue,RA 10173 refresher overdue 12d
+CHK-013,2026-12-18,Zone-B,Day,WS-CEB-013,EMP-3013,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-014,2026-12-18,Zone-B,Day,WS-CEB-014,EMP-3014,30,No,No,N/A_No_Visitors,Completed,GPO drift (30m timeout) and sticky note on bezel
+CHK-015,2026-12-18,Zone-B,Day,WS-CEB-015,EMP-3015,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-016,2026-12-18,Zone-B,Mid,WS-CEB-016,EMP-3016,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-017,2026-12-18,Zone-B,Mid,WS-CEB-017,EMP-3017,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-018,2026-12-18,Zone-B,Night,WS-CEB-018,EMP-3018,5,Yes,Yes,Unsigned_Night_Log,Completed,Bay B night contractor log missing escort signature
+CHK-019,2026-12-18,Zone-B,Night,WS-CEB-019,EMP-3019,5,Yes,Yes,N/A_No_Visitors,Overdue,PCI-DSS handling module overdue 24d
+CHK-020,2026-12-18,Zone-B,Night,WS-CEB-020,EMP-3020,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-021,2026-12-18,Zone-B,Day,WS-CEB-021,EMP-3021,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-022,2026-12-18,Zone-B,Day,WS-CEB-022,EMP-3022,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-023,2026-12-18,Zone-B,Mid,WS-CEB-023,EMP-3023,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-024,2026-12-18,Zone-B,Mid,WS-CEB-024,EMP-3024,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-025,2026-12-18,Zone-B,Night,WS-CEB-025,EMP-3025,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-026,2026-12-18,Zone-C,Day,WS-CEB-026,EMP-3026,5,Yes,Yes,N/A_No_Visitors,Overdue,Annual InfoSec awareness overdue 8d
+CHK-027,2026-12-18,Zone-C,Day,WS-CEB-027,EMP-3027,Disabled,No,Yes,N/A_No_Visitors,Completed,GPO drift (local power override disabled screen lock)
+CHK-028,2026-12-18,Zone-C,Day,WS-CEB-028,EMP-3028,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-029,2026-12-18,Zone-C,Mid,WS-CEB-029,EMP-3029,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-030,2026-12-18,Zone-C,Mid,WS-CEB-030,EMP-3030,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-031,2026-12-18,Zone-C,Mid,WS-CEB-031,EMP-3031,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-032,2026-12-18,Zone-C,Night,WS-CEB-032,EMP-3032,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-033,2026-12-18,Zone-C,NIGHT,WS-CEB-033,EMP-3033,5,Yes,Yes,Unsigned_Night_Log,Completed,Zone C night vendor entry missing sign-out time
+CHK-034,2026-12-18,Zone-C,Night,WS-CEB-034,EMP-3034,5,Yes,Yes,N/A_No_Visitors,Overdue,RA 10173 refresher overdue 31d
+CHK-035,2026-12-18,Zone-C,Day,WS-CEB-035,EMP-3035,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-036,2026-12-18,Zone-C,Day,WS-CEB-036,EMP-3036,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-037,2026-12-18,Zone-C,Mid,WS-CEB-037,EMP-3037,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-038,2026-12-18,Zone-D,Day,WS-CEB-038,EMP-3038,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-039,2026-12-18,Zone-D,Day,WS-CEB-039,EMP-3039,15,No,Yes,N/A_No_Visitors,Completed,GPO drift (15m timeout after workstation re-image)
+CHK-040,2026-12-18,Zone-D,Day,WS-CEB-040,EMP-3040,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-041,2026-12-18,Zone-D,Mid,WS-CEB-041,EMP-3041,5,Yes,Yes,N/A_No_Visitors,Overdue,Annual phishing module overdue 15d
+CHK-042,2026-12-18,Zone-D,Mid,WS-CEB-042,EMP-3042,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-043,2026-12-18,Zone-D,Mid,WS-CEB-043,EMP-3043,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-044,2026-12-18,Zone-D,Night,WS-CEB-044,EMP-3044,5,Yes,Yes,Signed_Verified,Completed,Compliant
+CHK-045,2026-12-18,Zone-D,Night,WS-CEB-045,EMP-3045,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-046,2026-12-18,Zone-D,Night,WS-CEB-046,EMP-3046,20,No,No,N/A_No_Visitors,Completed,GPO drift (20m timeout) and printed call script left on desk
+CHK-047,2026-12-18,Zone-D,Day,WS-CEB-047,EMP-3047,5,Yes,Yes,N/A_No_Visitors,Completed,Compliant
+CHK-048,2026-12-18,Zone-D,night,WS-CEB-048,EMP-3048,5,Yes,Yes,Unsigned_Night_Log,Completed,Zone D night maintenance log unsigned by floor lead
+CHK-049,2026-12-18,Zone-D,Mid,WS-CEB-049,EMP-3049,5,Yes,Yes,N/A_No_Visitors,Overdue,PCI-DSS handling module overdue 11d
+CHK-050,2026-12-18,Zone-D,Mid,WS-CEB-050,EMP-3050,5,Yes,Yes,Signed_Verified,Completed,Compliant

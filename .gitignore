@@ -1,0 +1,17 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office & spreadsheet temporary lock files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+*.tmp
+
+# Local editor and secrets hygiene
+.vscode/
+.idea/
+.env
+*.local

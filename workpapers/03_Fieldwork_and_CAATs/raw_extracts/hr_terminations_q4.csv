@@ -1,0 +1,16 @@
+Extract_Date,Employee_ID,HR_Full_Name,Corporate_Email,Department,Termination_Date,Exit_Type,Offboarding_Ticket_ID
+2026-12-20,EMP-1001,"Alvarez, Daniel",d.alvarez@aegis-cebu.example,Claims Ops,2026-10-14,Voluntary,HR-OFF-401
+2026-12-20,EMP-1002,"Bautista, Carlo",c.bautista@aegis-cebu.example,CLAIMS OPS,2026-12-06,Involuntary,HR-OFF-412
+2026-12-20,EMP-1003,"Castillo, Sofia",s.castillo@aegis-cebu.example,Finance AP,2026-10-28,Voluntary,HR-OFF-402
+2026-12-20,EMP-1004,"Dela Cruz-Santos, Maria Elena",m.delacruz@aegis-cebu.example,claims ops,2026-12-08,Voluntary,HR-OFF-413
+2026-12-20,EMP-1005,"Evangelista, Mark",m.evangelista@aegis-cebu.example,Contact Center,2026-11-04,Voluntary,HR-OFF-404
+2026-12-20,EMP-1006,"Flores, Hannah",h.flores@aegis-cebu.example,Broker Ops,2026-11-11,Voluntary,HR-OFF-405
+2026-12-20,EMP-1007,"Villanueva, Paolo ",p.villanueva@aegis-cebu.example,finance ap,2026-12-10,Voluntary,HR-OFF-414
+2026-12-20,EMP-1008,"Garcia, Bianca",b.garcia@aegis-cebu.example,Contact Center,2026-11-18,Voluntary,HR-OFF-406
+2026-12-20,EMP-1009,"Reyes, Jose M. Jr.",j.reyes@aegis-cebu.example,IT Ops,2026-12-11,Involuntary,HR-OFF-415
+2026-12-20,EMP-1010,"Hernandez, Miguel",m.hernandez@aegis-cebu.example,Policy Admin,2026-11-22,Voluntary,HR-OFF-407
+2026-12-20,EMP-1011,"Lim, Andrea",a.lim@aegis-cebu.example,Policy Admin,2026-11-26,Voluntary,HR-OFF-408
+2026-12-20,EMP-1012,"Mendoza, Clarissa",c.mendoza@aegis-cebu.example,Broker Ops,2026-12-13,Voluntary,HR-OFF-416
+2026-12-20,EMP-1013,"Ocampo, Rafael",r.ocampo@aegis-cebu.example,Contact Center,2026-11-29,Voluntary,HR-OFF-409
+2026-12-20,EMP-1014,"Soriano, Marco",m.soriano@aegis-cebu.example,POLICY ADMIN,2026-12-15,Voluntary,HR-OFF-417
+2026-12-20,EMP-1015,"Torres, Camille",c.torres@aegis-cebu.example,Claims Ops,2026-12-01,Voluntary,HR-OFF-410

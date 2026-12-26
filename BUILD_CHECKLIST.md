@@ -6,12 +6,12 @@
 - **Shutdown Rule:** 4:55 PM update checklist, commit, `git push`, hard stop at 5:00 PM.
 
 ## Day 1 (Sat, Dec 26) - M0 + M1: Setup, Asset/IBS Inventory & Control Crosswalk
-- [ ] Initialize public GitHub repo `grc-compliance-program` with 5-folder audit taxonomy and `.gitignore`
-- [ ] Create matching Google Drive folder `/MyDrive/grc-compliance-program/` + `PBC_Evidence_Vault/` subfolder
-- [ ] Save `BUILD_CHECKLIST.md` and `docs/PROJECT_SPEC.md`
-- [ ] Save all 4 zero-PII messy CSV extracts into `workpapers/03_Fieldwork_and_CAATs/raw_extracts/`
-- [ ] Create Google Sheet `GRC_Operating_Hub` with Tabs `01_Asset_IBS_Inventory` (20 assets) and `02_Control_Crosswalk` (20 unified controls)
-- [ ] **Gate 1:** Zero orphan IDs (`AST-`, `IBS-`, `CTL-`); `IBS-02` 6.5h vs. 4.0h RTO breach and `AST-016` SPOF flagged
+- [x] Initialize public GitHub repo `grc-compliance-program` with 5-folder audit taxonomy and `.gitignore`
+- [x] Create matching Google Drive folder `/MyDrive/grc-compliance-program/` + `PBC_Evidence_Vault/` subfolder
+- [x] Save `BUILD_CHECKLIST.md` and `docs/PROJECT_SPEC.md`
+- [x] Save all 4 zero-PII messy CSV extracts into `workpapers/03_Fieldwork_and_CAATs/raw_extracts/`
+- [x] Create Google Sheet `GRC_Operating_Hub` with Tabs `01_Asset_IBS_Inventory` (20 assets) and `02_Control_Crosswalk` (20 unified controls)
+- [x] **Gate 1:** Zero orphan IDs (`AST-`, `IBS-`, `CTL-`); `IBS-02` 6.5h vs. 4.0h RTO breach and `AST-016` SPOF flagged
 
 ## Day 2 (Sun, Dec 27) - M2 + TPRM: Risk Register, Reg Horizon, SOC 2 & Exception Memo
 - [ ] Populate Tab `03_Risk_RCSA_Register` (15-20 Cause/Event/Impact risks, 5x5 Inherent vs. Residual)

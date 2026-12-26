@@ -14,12 +14,12 @@
 - [x] **Gate 1:** Zero orphan IDs (`AST-`, `IBS-`, `CTL-`); `IBS-02` 6.5h vs. 4.0h RTO breach and `AST-016` SPOF flagged
 
 ## Day 2 (Sun, Dec 27) - M2 + TPRM: Risk Register, Reg Horizon, SOC 2 & Exception Memo
-- [ ] Populate Tab `03_Risk_RCSA_Register` (15-20 Cause/Event/Impact risks, 5x5 Inherent vs. Residual)
-- [ ] Populate Tab `06_Reg_Horizon_and_PBC` (GDPR/TCPA/CPS 230 horizon scan + 20-item PBC tracker)
-- [ ] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-402_Risk_Acceptance_Memo_Broker_Portal.md` (`AST-014`)
-- [ ] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-403_Vendor_SOC2_TypeII_CUEC_Review.md` (`AST-017`)
-- [ ] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-404_Regulatory_Horizon_Scan_GDPR_TCPA_CPS230.md`
-- [ ] **Gate 2:** Every `RSK-` row maps cleanly to valid `AST-` and `CTL-` IDs; WP-402/403/404 committed
+- [x] Populate Tab `03_Risk_RCSA_Register` (15-20 Cause/Event/Impact risks, 5x5 Inherent vs. Residual)
+- [x] Populate Tab `06_Reg_Horizon_and_PBC` (GDPR/TCPA/CPS 230 horizon scan + 20-item PBC tracker)
+- [x] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-402_Risk_Acceptance_Memo_Broker_Portal.md` (`AST-014`)
+- [x] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-403_Vendor_SOC2_TypeII_CUEC_Review.md` (`AST-017`)
+- [x] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-404_Regulatory_Horizon_Scan_GDPR_TCPA_CPS230.md`
+- [x] **Gate 2:** Every `RSK-` row maps cleanly to valid `AST-` and `CTL-` IDs; WP-402/403/404 committed
 
 ## Day 3 (Mon, Dec 28) - M3: Charter, 4-Role Swimlane, Walkthrough & RACM
 - [ ] Draft `workpapers/01_Planning_and_Scope/WP-101_Audit_Charter_and_Scope.md`

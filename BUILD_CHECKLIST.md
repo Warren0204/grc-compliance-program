@@ -36,11 +36,11 @@
 - [x] **Gate 4:** 100% raw extract rows reconciled; 6 ghost accounts, 2 AP SoD conflicts, 1 vendor-employee overlap, 4 GPO drift units, 3 unsigned night logs, and 14.0% overdue training documented
 
 ## Day 5 (Wed, Dec 30 - Rizal Day) - M5: CAPA Hub, Slippage Diff & Apps Script Gate
-- [ ] Populate Tab `05_CAPA_and_Exceptions`, Tab `05b_Monthly_Slippage_Diff`, and Tab `07_Audit_Trail_Log`
-- [ ] Bind `evidenceGate.gs` (`onEdit` blocker) and `slaExpiryAlerts.gs` (daily dedup trigger) to `GRC_Operating_Hub`
-- [ ] Run live test blocking 2 High CAPA paper-compliance closures (`CAPA-001`, `CAPA-003`) and capture proof screenshot
-- [ ] Export `.gs` files to `apps_script/`
-- [ ] **Gate 5:** Screenshot verifies auto-revert to `Rejected_Rework` + `07_Audit_Trail_Log` entry; 3 silent date pushes flagged via formulas
+- [x] Populate Tab `05_CAPA_and_Exceptions`, Tab `05b_Monthly_Slippage_Diff`, and Tab `07_Audit_Trail_Log`
+- [x] Bind `evidenceGate.gs` (`onEdit` blocker) and `slaExpiryAlerts.gs` (daily dedup trigger) to `GRC_Operating_Hub`
+- [x] Run live test blocking 2 High CAPA paper-compliance closures (`CAPA-001`, `CAPA-003`) and capture proof screenshot
+- [x] Export `.gs` files to `apps_script/`
+- [x] **Gate 5:** Screenshot verifies auto-revert to `Rejected_Rework` + `07_Audit_Trail_Log` entry; 3 silent date pushes flagged via formulas
 
 ## Holiday Pause (Thu, Dec 31 & Fri, Jan 1)
 - [ ] Full days OFF (New Year's Eve & New Year's Day)

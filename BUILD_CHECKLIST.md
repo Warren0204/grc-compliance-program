@@ -30,10 +30,10 @@
 - [x] **Gate 3:** All 3 swimlane export formats committed; AP SoD design gap and offboarding handoff gap isolated in RACM
 
 ## Day 4 (Tue, Dec 29) - M4: IPE Log, Access CAATs & BPO Floor Health Check
-- [ ] Document `workpapers/03_Fieldwork_and_CAATs/WP-301_IPE_Completeness_and_Accuracy_Log.md`
-- [ ] Build Tab `04_CAATs_Access_Audit` and export `WP-302_User_Access_and_SoD_CAATs_Workpaper.xlsx` (XLOOKUP/COUNTIFS + tickmarks + 25-item sample)
-- [ ] Complete `workpapers/03_Fieldwork_and_CAATs/WP-303_BPO_Floor_Physical_and_CleanDesk_Checklist.md`
-- [ ] **Gate 4:** 100% raw extract rows reconciled; 6 ghost accounts, 2 AP SoD conflicts, 1 vendor-employee overlap, 4 GPO drift units, 3 unsigned night logs, and 14.0% overdue training documented
+- [x] Document `workpapers/03_Fieldwork_and_CAATs/WP-301_IPE_Completeness_and_Accuracy_Log.md`
+- [x] Build Tab `04_CAATs_Access_Audit` and export `WP-302_User_Access_and_SoD_CAATs_Workpaper.xlsx` (XLOOKUP/COUNTIFS + tickmarks + 25-item sample)
+- [x] Complete `workpapers/03_Fieldwork_and_CAATs/WP-303_BPO_Floor_Physical_and_CleanDesk_Checklist.md`
+- [x] **Gate 4:** 100% raw extract rows reconciled; 6 ghost accounts, 2 AP SoD conflicts, 1 vendor-employee overlap, 4 GPO drift units, 3 unsigned night logs, and 14.0% overdue training documented
 
 ## Day 5 (Wed, Dec 30 - Rizal Day) - M5: CAPA Hub, Slippage Diff & Apps Script Gate
 - [ ] Populate Tab `05_CAPA_and_Exceptions`, Tab `05b_Monthly_Slippage_Diff`, and Tab `07_Audit_Trail_Log`

@@ -22,12 +22,12 @@
 - [x] **Gate 2:** Every `RSK-` row maps cleanly to valid `AST-` and `CTL-` IDs; WP-402/403/404 committed
 
 ## Day 3 (Mon, Dec 28) - M3: Charter, 4-Role Swimlane, Walkthrough & RACM
-- [ ] Draft `workpapers/01_Planning_and_Scope/WP-101_Audit_Charter_and_Scope.md`
-- [ ] Draft `workpapers/01_Planning_and_Scope/WP-102_Independence_and_Three_Lines_Check.md`
-- [ ] Draw `WP-201_JML_and_AP_Control_Swimlane` in draw.io (4 roles, `R1-R8`, `C1-C8`) and export `.drawio`, `.vsdx`, `.png`
-- [ ] Complete `workpapers/02_Process_Maps_and_RACM/WP-202_Walkthrough_ToD_vs_ToE_Summary.md`
-- [ ] Complete `workpapers/02_Process_Maps_and_RACM/WP-203_RACM_and_Control_Crosswalk.xlsx`
-- [ ] **Gate 3:** All 3 swimlane export formats committed; AP SoD design gap and offboarding handoff gap isolated in RACM
+- [x] Draft `workpapers/01_Planning_and_Scope/WP-101_Audit_Charter_and_Scope.md`
+- [x] Draft `workpapers/01_Planning_and_Scope/WP-102_Independence_and_Three_Lines_Check.md`
+- [x] Draw `WP-201_JML_and_AP_Control_Swimlane` in draw.io (4 roles, `R1-R8`, `C1-C8`) and export `.drawio`, `.vsdx`, `.png`
+- [x] Complete `workpapers/02_Process_Maps_and_RACM/WP-202_Walkthrough_ToD_vs_ToE_Summary.md`
+- [x] Complete `workpapers/02_Process_Maps_and_RACM/WP-203_RACM_and_Control_Crosswalk.xlsx`
+- [x] **Gate 3:** All 3 swimlane export formats committed; AP SoD design gap and offboarding handoff gap isolated in RACM
 
 ## Day 4 (Tue, Dec 29) - M4: IPE Log, Access CAATs & BPO Floor Health Check
 - [ ] Document `workpapers/03_Fieldwork_and_CAATs/WP-301_IPE_Completeness_and_Accuracy_Log.md`

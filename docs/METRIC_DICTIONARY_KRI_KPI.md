@@ -6,7 +6,7 @@
 | **Document ID** | `DOC-GRC-KRI-001` (`docs/METRIC_DICTIONARY_KRI_KPI.md`) |
 | **Client Environment** | Aegis Shared Services Cebu (300-Seat Cebu IT Park BPO & Financial Services Hub) |
 | **Primary Data Source** | `GRC_Operating_Hub` (Google Sheets, Tabs `01` through `07`) |
-| **BI Layer** | Google Looker Studio (2-Page Executive KRI & Slippage Dashboard) |
+| **BI Layer** | [Live Interactive Executive Dashboard (Looker Studio / Google Data Studio)](https://datastudio.google.com/reporting/2b68544f-d2e5-4dff-b981-9a64063524e8) (2-Page KRI & Slippage View) |
 | **Refresh & Review Cadence** | Live Sheet Connection (15-Minute Cache) / Monthly Board Risk Committee Review |
 | **Cutoff Date** | `2026-12-30` |
 
@@ -20,7 +20,7 @@ This dictionary defines the **5 Key Risk Indicators (KRIs)** and **2 Key Perform
 |---|---|---|---|---|---|---|---|---|---|
 | **`KRI-01`** | KRI | **Active Terminated Ghost Accounts** | `04_CAATs_Access_Audit` (`Col T`) | `COUNTIF(T2:T31, "GHOST_ACCOUNT")` | **6** | `0` | `1` | `>= 2` | **RED** |
 | **`KRI-02`** | KRI | **Core ERP AP SoD Conflicts** | `04_CAATs_Access_Audit` (`Col U`) | `COUNTIF(U2:U31, "SOD_CONFLICT")` | **2** *(+1 bank overlap)* | `0` | `N/A` (Zero Tolerance) | `>= 1` | **RED** |
-| **`KRI-03`** | KRI | **Critical IBS RTO Tolerance Breaches** | `01_Asset_IBS_Inventory` (`Col I`) | `COUNTIF(I2:I21, "BREACH")` | **1** (`IBS-02`: 6.5h vs 4.0h) | `0` | `N/A` (Zero Tolerance) | `>= 1` | **RED** |
+| **`KRI-03`** | KRI | **Critical IBS RTO Tolerance Breaches** | `01_Asset_IBS_Inventory` (`Col L`) | `COUNTIF(L2:L21, "BREACH")` | **1** (`IBS-02`: 6.5h vs 4.0h) | `0` | `N/A` (Zero Tolerance) | `>= 1` | **RED** |
 | **`KRI-04`** | KRI | **Unapproved Silent CAPA Date Slippages** | `05b_Monthly_Slippage_Diff` (`Col L`) | `COUNTIF(L2:L11, "SILENT_SLIPPAGE")` | **3** (`+60d`, `+45d`, `+35d`) | `0` | `1` | `>= 2` | **RED** |
 | **`KRI-05`** | KRI | **Blocked Paper-Compliance Closure Attempts** | `07_Audit_Trail_Log` (`Col C`) | `COUNTIF(C2:C10, "CLOSURE_BLOCKED")` | **2** (`CAPA-001`, `CAPA-003`) | `0` | `1` | `>= 2` | **RED** |
 | **`KPI-01`** | KPI | **External Audit PBC Readiness %** | `06_Reg_Horizon_and_PBC` (`Cols B, I`) | `COUNTIFS(B:B,"PBC_Tracker",I:I,"Ready") / COUNTIF(B:B,"PBC_Tracker")` | **95.0%** (`19 / 20`) | `>= 90.0%` | `75.0% to 89.9%` | `< 75.0%` | **GREEN** |

@@ -9,7 +9,7 @@
 | **Linked Risk / Control / CAPA** | `RSK-005` / `CTL-009` / `CAPA-005` |
 | **Audit Report Reviewed** | CloudLedger Clearing SaaS SOC 2 Type II Report (AICPA Trust Services Criteria: Security, Availability, Confidentiality) |
 | **Report Observation Period** | 2025-11-01 to 2026-10-31 (12 Months) |
-| **Bridge Letter Status** | Requested for 2026-11-01 to 2026-12-27 (Required before external audit close) |
+| **Bridge Letter Status** | Requested for 2026-11-01 to 2026-12-31 (Required before external audit close) |
 | **Review Date & Reviewer** | 2026-12-27 / Vendor Risk Lead & GRC Compliance |
 
 ---
@@ -45,4 +45,4 @@ A SOC 2 Type II report assumes the customer (Aegis Shared Services Cebu) operate
 
 ## 5. Review Conclusion & Traceability
 * **Vendor Risk Determination:** **Conditional Continue (Elevated Monitoring)** pending Bridge Letter receipt, branch-protection proof, and full evidence-gated verification of `CUEC-01`, `CUEC-02`, and `CUEC-03`.
-* **Governance Alert:** Note that `CAPA-005` (`RSK-005`) was flagged in raw RCSA snapshot analysis for an unapproved target-date push from `2026-12-15` to `2027-01-29` (+45 days). This slippage will be surfaced directly in `05b_Monthly_Slippage_Diff` (Day 5) and escalated in the Board Risk Committee Pack (Day 7).
+* **Governance Alert:** Note that `CAPA-005` (`RSK-005`) was flagged in raw RCSA snapshot analysis for an unapproved target-date push from `2026-12-15` to `2027-01-29` (+45 days). This slippage is surfaced directly in `05b_Monthly_Slippage_Diff` and escalated in the Board Risk Committee Pack.

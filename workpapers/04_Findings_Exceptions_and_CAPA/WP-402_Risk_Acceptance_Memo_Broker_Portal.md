@@ -16,7 +16,7 @@
 ---
 
 ## 2. Policy Requirement & Control Gap
-* **Policy Standard:** Enterprise Identity and Access Policy (`CTL-005`), aligned with ISO/IEC 27001:2022 Annex A.8.5, NIST CSF 2.0 PR.AA-03, PCI-DSS v4.0 Req 8.4.2, and APRA CPS 230 Para 25, mandates Enterprise Single Sign-On (SSO) and phishing-resistant Multi-Factor Authentication (MFA) for all applications processing Restricted or Confidential client data.
+* **Policy Standard:** Enterprise Identity and Access Policy (`CTL-005`), aligned with ISO/IEC 27001:2022 Annex A.8.5, NIST CSF 2.0 PR.AA-03, PCI-DSS v4.0.1 Req 8.4.2, and APRA CPS 230 Para 25, mandates Enterprise Single Sign-On (SSO) and phishing-resistant Multi-Factor Authentication (MFA) for all applications processing Restricted or Confidential client data.
 * **Identified Gap:** `AST-014` (Third-Party Broker Portal), an external SaaS portal operated by a key regional insurance broker partner, only supports legacy username-and-password authentication. SAML 2.0 / OIDC SSO and native TOTP/FIDO2 MFA are not available on the partner's current software release.
 * **Commercial Constraint:** Broker Operations processes daily policy endorsements and renewal schedules for `IBS-01` through `AST-014`. Blocking access immediately would halt SLA-bound client servicing and trigger material contractual penalties. Commercial leadership has escalated a formal vendor enhancement request, with partner roadmap delivery targeted for Q1 2027.
 

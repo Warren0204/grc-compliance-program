@@ -204,7 +204,7 @@ Unlocked BPO endpoints, unescorted night contractors, and overdue privacy traini
 ---
 
 ## 4. Audit Sign-Off & External Audit Readiness Gate
-Closure of **Critical findings `FND-001` (`CAPA-001`) and `FND-002` (`CAPA-003`)** is mandatory before external client auditors arrive. Every finding above is tracked live inside `GRC_Operating_Hub!05_CAPA_and_Exceptions` under automated `evidenceGate.gs` enforcement (`CTL-019`) and escalated in the Board Risk Committee Pack (`WP-501`, Day 7).
+Closure of **Critical findings `FND-001` (`CAPA-001`) and `FND-002` (`CAPA-003`)** is mandatory before external client auditors arrive. Every finding above is tracked live inside `GRC_Operating_Hub!05_CAPA_and_Exceptions` under automated `evidenceGate.gs` enforcement (`CTL-019`) and escalated in the Board Risk Committee Pack (`workpapers/05_Executive_Reporting/Board_Risk_Committee_Pack.pdf`).
 
 * **Prepared By:** Internal Audit & GRC Readiness Lead | **Date:** `2026-12-30`
 * **Reviewed By:** Audit and Risk Committee Chair (Pending Board Pack Briefing)

@@ -9,7 +9,7 @@
 - ISO/IEC 27001:2022 Annex A
 - NIST CSF 2.0
 - ISO 31000:2018
-- PCI-DSS v4.0
+- PCI-DSS v4.0.1
 - GDPR & TCPA
 - APRA CPS 230 / UK PRA Operational Resilience
 - Philippine Data Privacy Act of 2012 (RA 10173)

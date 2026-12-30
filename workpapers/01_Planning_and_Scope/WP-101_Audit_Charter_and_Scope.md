@@ -29,7 +29,7 @@ To fulfill this mandate, the Audit and Risk Committee grants the Audit Lead:
 |---|---|---|---|---|
 | `IBS-01` | Policy Admin & Client Servicing | `AST-003`, `AST-007`, `AST-011`, `AST-014`, `AST-016` | 4.0 hrs | ISO 27001, GDPR, PH RA 10173, APRA CPS 230 |
 | `IBS-02` | Claims Settlement | `AST-002`, `AST-006`, `AST-012`, `AST-016` | 4.0 hrs | APRA CPS 230, ISO 27001, PH RA 10173 |
-| `IBS-03` | Contact Center & Floor Ops | `AST-004`, `AST-009`, `AST-010`, `AST-013`, `AST-015`, `AST-020` | 2.0 hrs | PCI-DSS v4.0, FCC TCPA, PH RA 10173 |
+| `IBS-03` | Contact Center & Floor Ops | `AST-004`, `AST-009`, `AST-010`, `AST-013`, `AST-015`, `AST-020` | 2.0 hrs | PCI-DSS v4.0.1, FCC TCPA, PH RA 10173 |
 | `IBS-04` | Finance AP & Settlement Clearing | `AST-001`, `AST-005`, `AST-008`, `AST-017`, `AST-018`, `AST-019` | 4.0 hrs | SOX ITGC / SoD, ISO 27001, APRA CPS 230 |
 
 ### Priority Audit Domains
@@ -49,10 +49,10 @@ To fulfill this mandate, the Audit and Risk Committee grants the Audit Lead:
 | Phase | Key Workpapers | Linked PBC IDs | Target Completion |
 |---|---|---|---|
 | Planning & Scope | `WP-101`, `WP-102` | `PBC-001`, `PBC-002` | 2026-12-28 |
-| Process Maps & RACM | `WP-201` (`.drawio`/`.vsdx`/`.png`), `WP-202`, `WP-203` | `PBC-006`, `PBC-007` | 2026-12-28 |
+| Process Maps & RACM | `WP-201` (`.drawio`/`.png`), `WP-202`, `WP-203` | `PBC-006`, `PBC-007` | 2026-12-28 |
 | Fieldwork & CAATs | `WP-301`, `WP-302`, `WP-303` | `PBC-008` to `PBC-012` | 2026-12-29 |
 | CAPA Automation & TPRM | `WP-402`, `WP-403`, `WP-404`, `evidenceGate.gs`, `slaExpiryAlerts.gs` | `PBC-013` to `PBC-019` | 2026-12-30 |
-| Findings & Executive Pack | `WP-401`, `Board_Risk_Committee_Pack.pdf`, Looker Studio KRI Hub | `PBC-020` | 2027-01-03 |
+| Findings & Executive Pack | `WP-401`, `Board_Risk_Committee_Pack.pdf`, Looker Studio KRI Hub | `PBC-020` | 2026-12-30 |
 
 ---
 

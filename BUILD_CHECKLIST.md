@@ -34,7 +34,7 @@
 - [x] Build Tab `04_CAATs_Access_Audit` and export `WP-302_User_Access_and_SoD_CAATs_Workpaper.xlsx` (XLOOKUP/COUNTIFS + tickmarks + 25-item sample)
 - [x] Complete `workpapers/03_Fieldwork_and_CAATs/WP-303_BPO_Floor_Physical_and_CleanDesk_Checklist.md`
 - [x] **Gate 4:** 100% raw extract rows reconciled; 6 ghost accounts, 2 AP SoD conflicts, 1 vendor-employee overlap, 4 GPO drift units, 3 unsigned night logs, and 14.0% overdue training documented
-
+  
 ## Day 5 (Wed, Dec 30 - Rizal Day) - M5: CAPA Hub, Slippage Diff & Apps Script Gate
 - [x] Populate Tab `05_CAPA_and_Exceptions`, Tab `05b_Monthly_Slippage_Diff`, and Tab `07_Audit_Trail_Log`
 - [x] Bind `evidenceGate.gs` (`onEdit` blocker) and `slaExpiryAlerts.gs` (daily dedup trigger) to `GRC_Operating_Hub`
@@ -52,8 +52,8 @@
 - [x] **Gate 6:** All 5 findings enforce Criteria/Condition/Cause/Consequence/Corrective Action with owners and target dates
 
 ## Day 7 (Sun, Jan 3) - M7: Looker Studio Dashboard, 6-Slide Board Pack & Ship
-- [ ] Connect `GRC_Operating_Hub` live to Looker Studio (2-page Executive KRI & Slippage Dashboard) and save screenshots in `looker_studio/screenshots/`
-- [ ] Write `docs/METRIC_DICTIONARY_KRI_KPI.md` (5 KRIs + 2 KPIs with RAG thresholds)
-- [ ] Export 6-slide `workpapers/05_Executive_Reporting/Board_Risk_Committee_Pack.pdf` and `GRC_Operating_Hub_Snapshot.xlsx`
-- [ ] Polish `README.md` with live Looker Studio link and verified audit counts
-- [ ] **Gate 7:** All 5 audit folders complete and pushed to `main` (ready for Step C Packaging)
+- [x] Connect `GRC_Operating_Hub` live to Looker Studio (2-page Executive KRI & Slippage Dashboard) and save screenshots in `looker_studio/screenshots/`
+- [x] Write `docs/METRIC_DICTIONARY_KRI_KPI.md` (5 KRIs + 2 KPIs with RAG thresholds)
+- [x] Export 6-slide `workpapers/05_Executive_Reporting/Board_Risk_Committee_Pack.pdf` and `GRC_Operating_Hub_Snapshot.xlsx`
+- [x] Polish `README.md` with live Looker Studio link and verified audit counts
+- [x] **Gate 7:** All 5 audit folders complete and pushed to `main` (ready for Step C Packaging)

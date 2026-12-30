@@ -43,13 +43,13 @@
 - [x] **Gate 5:** Screenshot verifies auto-revert to `Rejected_Rework` + `07_Audit_Trail_Log` entry; 3 silent date pushes flagged via formulas
 
 ## Holiday Pause (Thu, Dec 31 & Fri, Jan 1)
-- [ ] Full days OFF (New Year's Eve & New Year's Day)
+- [x] Full days OFF (New Year's Eve & New Year's Day)
 
 ## Day 6 (Sat, Jan 2) - M6: 5Cs Internal Audit Report, Operating SOP & ADRs
-- [ ] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-401_Internal_Audit_5Cs_Findings_Report.md` (5 formal 5Cs findings + 5-Whys RCA)
-- [ ] Write `docs/GRC_OPERATING_SOP.md`
-- [ ] Write `docs/GOVERNANCE_TRADEOFFS.md` (3 ADRs)
-- [ ] **Gate 6:** All 5 findings enforce Criteria/Condition/Cause/Consequence/Corrective Action with owners and target dates
+- [x] Write `workpapers/04_Findings_Exceptions_and_CAPA/WP-401_Internal_Audit_5Cs_Findings_Report.md` (5 formal 5Cs findings + 5-Whys RCA)
+- [x] Write `docs/GRC_OPERATING_SOP.md`
+- [x] Write `docs/GOVERNANCE_TRADEOFFS.md` (3 ADRs)
+- [x] **Gate 6:** All 5 findings enforce Criteria/Condition/Cause/Consequence/Corrective Action with owners and target dates
 
 ## Day 7 (Sun, Jan 3) - M7: Looker Studio Dashboard, 6-Slide Board Pack & Ship
 - [ ] Connect `GRC_Operating_Hub` live to Looker Studio (2-page Executive KRI & Slippage Dashboard) and save screenshots in `looker_studio/screenshots/`
